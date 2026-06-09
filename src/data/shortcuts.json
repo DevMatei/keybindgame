@@ -1,0 +1,35 @@
+[
+  {
+    "id": "vscode-save",
+    "action": "Save file",
+    "keys": {
+      "windows": "ctrl+s",
+      "mac": "cmd+s",
+      "linux": "ctrl+s"
+    },
+    "category": "VS Code",
+    "testable": true
+  },
+  {
+    "id": "vscode-find",
+    "action": "Find",
+    "keys": {
+      "windows": "ctrl+f",
+      "mac": "cmd+f",
+      "linux": "ctrl+f"
+    },
+    "category": "VS Code",
+    "testable": true
+  },
+  {
+    "id": "vscode-toggle-line-comment",
+    "action": "Toggle line comment",
+    "keys": {
+      "windows": "ctrl+/",
+      "mac": "cmd+/",
+      "linux": "ctrl+/"
+    },
+    "category": "VS Code",
+    "testable": true
+  }
+]
