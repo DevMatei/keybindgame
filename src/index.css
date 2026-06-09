@@ -1,0 +1,39 @@
+:root {
+    --bg-main: #0a0b0d;
+    --bg-card: #12141a;
+    --bg-kbd: #1d2027;
+    --border-color: #242933;
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+    --color-accent: #3b82f6;
+    --color-accent-hover: #2563eb;
+    --color-sucess: #10b981;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
+    --font-sans: 'Outfit', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
